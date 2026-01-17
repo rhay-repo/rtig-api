@@ -1,0 +1,329 @@
+{
+  "SignonRq" : {
+    "SignonPswd" : {
+      "CustId" : {
+        "CustLoginId" : "SAMPLE"
+      }
+    },
+    "ClientApp" : {
+      "Org" : "CNA",
+      "Name" : "SAMPLE",
+      "Version" : "1"
+    }
+  },
+  "InsuranceSvcRq" : [ {
+    "BOPPolicyQuoteInqRq" : [ {
+      "Producer" : [ {
+        "ProducerInfo" : {
+          "ContractNumber" : {
+            "value" : "000000"
+          },
+          "com.cna_branchCode" : [ {
+            "value" : "010"
+          } ]
+        }
+      } ],
+      "InsuredOrPrincipal" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "BOP Missing Data Error Sample Request"
+              }
+            },
+            "LegalEntityCd" : {
+              "value" : "CP"
+            },
+            "TaxIdentity" : [ {
+              "TaxIdTypeCd" : {
+                "value" : "FEIN"
+              },
+              "TaxId" : {
+                "value" : "921231231"
+              }
+            } ]
+          } ],
+          "Addr" : [ {
+            "AddrTypeCd" : [ {
+              "value" : "MailingAddress"
+            } ],
+            "Addr1" : {
+              "value" : "872 Jadewood Drive"
+            },
+            "City" : {
+              "value" : "GARY"
+            },
+            "StateProvCd" : {
+              "value" : "IN"
+            },
+            "PostalCode" : {
+              "value" : "46408"
+            }
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "CommunicationUseCd" : [ {
+                "value" : "Day"
+              } ],
+              "PhoneNumber" : {
+                "value" : "111-111-1111"
+              }
+            } ]
+          }
+        },
+        "InsuredOrPrincipalInfo" : {
+          "InsuredOrPrincipalRoleCd" : [ {
+            "value" : "Insured"
+          } ],
+          "BusinessInfo" : {
+            "SICCd" : {
+              "value" : "56990_53"
+            },
+            "NumEmployeesFullTime" : {
+              "value" : 1
+            },
+            "NumEmployeesPartTime" : {
+              "value" : 2
+            }
+          }
+        }
+      } ],
+      "CommlPolicy" : {
+        "LOBCd" : {
+          "value" : "BOP"
+        },
+        "ControllingStateProvCd" : {
+          "value" : "IN"
+        },
+        "ContractTerm" : {
+          "EffectiveDt" : {
+            "value" : "2026-01-13"
+          },
+          "ExpirationDt" : {
+            "value" : "2027-01-13"
+          },
+          "DurationPeriod" : {
+            "NumUnits" : {
+              "value" : 12
+            },
+            "UnitMeasurementCd" : {
+              "value" : "MON"
+            }
+          }
+        },
+        "NumLosses" : {
+          "value" : 0
+        },
+        "OtherOrPriorPolicy" : [ {
+          "InsurerName" : {
+            "value" : "Unknown"
+          }
+        } ],
+        "CommlPolicySupplement" : {
+          "LengthTimeInBusiness" : {
+            "NumUnits" : {
+              "value" : 10
+            },
+            "UnitMeasurementCd" : {
+              "value" : "ANN"
+            }
+          }
+        }
+      },
+      "Location" : [ {
+        "Addr" : {
+          "AddrTypeCd" : [ {
+            "value" : "MailingAddress"
+          } ],
+          "Addr1" : {
+            "value" : "872 Jadewood Drive"
+          },
+          "City" : {
+            "value" : "GARY"
+          },
+          "StateProvCd" : {
+            "value" : "IN"
+          },
+          "PostalCode" : {
+            "value" : "46408"
+          }
+        },
+        "id" : "L1"
+      } ],
+      "BOPLineBusiness" : {
+        "LOBCd" : {
+          "value" : "BOP"
+        },
+        "PropertyInfo" : {
+          "CommlPropertyInfo" : [ {
+            "ItemValueAmt" : {
+              "Amt" : {
+                "value" : 1000000
+              }
+            },
+            "CommlCoverage" : [ {
+              "CoverageCd" : {
+                "value" : "BPP"
+              },
+              "Limit" : [ {
+                "FormatInteger" : {
+                  "value" : 20000
+                }
+              } ]
+            }, {
+              "CoverageCd" : {
+                "value" : "BLDG"
+              },
+              "Limit" : [ {
+                "FormatInteger" : {
+                  "value" : 10000
+                }
+              } ]
+            }, {
+              "CoverageCd" : {
+                "value" : "WH"
+              },
+              "Deductible" : [ {
+                "FormatInteger" : {
+                  "value" : 0
+                }
+              } ]
+            }, {
+              "CoverageCd" : {
+                "value" : "GLASS"
+              },
+              "Deductible" : [ {
+                "FormatText" : {
+                  "value" : "Policy Level"
+                }
+              } ]
+            } ],
+            "LocationRef" : "L1"
+          } ]
+        },
+        "LiabilityInfo" : {
+          "CommlCoverage" : [ {
+            "CoverageCd" : {
+              "value" : "GENAG"
+            },
+            "Limit" : [ {
+              "FormatInteger" : {
+                "value" : 2000000
+              },
+              "LimitAppliesToCd" : [ {
+                "value" : "Aggregate"
+              } ]
+            } ]
+          }, {
+            "CoverageCd" : {
+              "value" : "EAOCC"
+            },
+            "Limit" : [ {
+              "FormatInteger" : {
+                "value" : 1000000
+              },
+              "LimitAppliesToCd" : [ {
+                "value" : "PerOcc"
+              } ]
+            } ]
+          } ],
+          "GeneralLiabilityClassification" : [ {
+            "ClassCd" : {
+              "value" : "56319E"
+            },
+            "ClassCdDesc" : {
+              "value" : "Clothing Stores - Athletic"
+            },
+            "Exposure" : {
+              "value" : 1000000
+            },
+            "AlternativeExposure" : {
+              "value" : 0
+            },
+            "PremiumBasisCd" : {
+              "value" : "GrSales"
+            },
+            "LocationRef" : "L1"
+          } ]
+        },
+        "com.cna_QuestionAnswer" : [ {
+          "com.cna_QuestionCd" : {
+            "value" : "UWSTMT"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        } ]
+      },
+      "CommlSubLocation" : [ {
+        "Construction" : {
+          "ConstructionCd" : [ {
+            "value" : "JM"
+          } ],
+          "YearBuilt" : {
+            "value" : "2010"
+          },
+          "BldgArea" : {
+            "NumUnits" : {
+              "value" : 10000
+            }
+          },
+          "NumStories" : {
+            "value" : 1
+          },
+          "NumBasements" : {
+            "value" : 1
+          },
+          "com.cna_UnFinishedBasementArea" : {
+            "NumUnits" : {
+              "value" : 0
+            }
+          },
+          "com.cna_FinishedBasementArea" : {
+            "NumUnits" : {
+              "value" : 0
+            }
+          }
+        },
+        "BldgImprovements" : {
+          "HeatingImprovementYear" : {
+            "value" : "2021"
+          },
+          "PlumbingImprovementYear" : {
+            "value" : "2021"
+          },
+          "RoofingImprovementYear" : {
+            "value" : "2010"
+          },
+          "WiringImprovementYear" : {
+            "value" : "2010"
+          }
+        },
+        "BldgProtection" : {
+          "DistanceToFireStation" : {
+            "NumUnits" : {
+              "value" : 4
+            }
+          },
+          "DistanceToHydrant" : {
+            "NumUnits" : {
+              "value" : 1000
+            }
+          }
+        },
+        "BldgOccupancy" : [ {
+          "com.cna_OccupancyTypeCd" : {
+            "value" : "b"
+          },
+          "com.cna_OccupancyCd" : [ {
+            "value" : "OF1"
+          } ]
+        } ],
+        "LocationRef" : "L1"
+      } ]
+    } ]
+  } ]
+}

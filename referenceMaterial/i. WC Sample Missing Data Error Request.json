@@ -1,0 +1,226 @@
+{
+  "SignonRq" : {
+    "SignonPswd" : {
+      "CustId" : {
+        "CustLoginId" : "SAMPLE"
+      }
+    },
+    "ClientApp" : {
+      "Org" : "CNA",
+      "Name" : "SAMPLE",
+      "Version" : "1"
+    }
+  },
+  "InsuranceSvcRq" : [ {
+    "WorkCompPolicyQuoteInqRq" : [ {
+      "Producer" : [ {
+        "ProducerInfo" : {
+          "ContractNumber" : {
+            "value" : "000000"
+          },
+          "com.cna_branchCode" : [ {
+            "value" : "010"
+          } ]
+        }
+      } ],
+      "InsuredOrPrincipal" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "WC Missing Data Error Sample Request"
+              }
+            },
+            "TaxIdentity" : [ {
+              "TaxIdTypeCd" : {
+                "value" : "FEIN"
+              },
+              "TaxId" : {
+                "value" : "921231231"
+              }
+            } ],
+            "id" : "N001"
+          } ],
+          "Addr" : [ {
+            "AddrTypeCd" : [ {
+              "value" : "MailingAddress"
+            } ],
+            "Addr1" : {
+              "value" : "3132 White River Way"
+            },
+            "City" : {
+              "value" : "Farmington"
+            },
+            "StateProvCd" : {
+              "value" : "UT"
+            },
+            "PostalCode" : {
+              "value" : "84025"
+            }
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "PhoneNumber" : {
+                "value" : "+1-111-1111111"
+              }
+            } ],
+            "EmailInfo" : [ {
+              "EmailAddr" : {
+                "value" : "user@example.com"
+              }
+            } ]
+          }
+        },
+        "InsuredOrPrincipalInfo" : {
+          "BusinessInfo" : {
+            "SICCd" : {
+              "value" : "80991_50"
+            },
+            "NumEmployeesFullTime" : {
+              "value" : 1
+            },
+            "NumEmployeesPartTime" : {
+              "value" : 1
+            }
+          }
+        }
+      } ],
+      "CommlPolicy" : {
+        "ContractTerm" : {
+          "EffectiveDt" : {
+            "value" : "2026-01-13"
+          },
+          "ExpirationDt" : {
+            "value" : "2027-01-13"
+          }
+        },
+        "NumLosses" : {
+          "value" : 0
+        },
+        "QuestionAnswer" : [ {
+          "QuestionCd" : {
+            "value" : "com.cna_MonopolisticInd"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        } ],
+        "CommlPolicySupplement" : {
+          "LengthTimeInBusiness" : {
+            "NumUnits" : {
+              "value" : 1
+            }
+          },
+          "com.cna_NumPowerUnitsOwned" : {
+            "NumUnits" : {
+              "value" : 1
+            }
+          }
+        }
+      },
+      "Location" : [ {
+        "Addr" : {
+          "AddrTypeCd" : [ {
+            "value" : "MailingAddress"
+          } ],
+          "Addr1" : {
+            "value" : "3132 White River Way"
+          },
+          "City" : {
+            "value" : "Farmington"
+          },
+          "StateProvCd" : {
+            "value" : "UT"
+          },
+          "PostalCode" : {
+            "value" : "84025"
+          }
+        },
+        "id" : "L1"
+      } ],
+      "WorkCompLineBusiness" : {
+        "LOBCd" : {
+          "value" : "WORK"
+        },
+        "WorkCompRateState" : [ {
+          "WorkCompLocInfo" : [ {
+            "WorkCompRateClass" : [ {
+              "RatingClassificationCd" : {
+                "value" : "8810F"
+              },
+              "Exposure" : "45000"
+            } ],
+            "LocationRef" : "L1",
+            "NameInfoRef" : "N001"
+          } ]
+        } ],
+        "CommlCoverage" : [ {
+          "CoverageCd" : {
+            "value" : "WCEL"
+          },
+          "Limit" : [ {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "BIEachOcc"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisEachEmpl"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisPol"
+            } ]
+          } ]
+        } ],
+        "com.cna_QuestionAnswer" : [ {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK06"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20292"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20294"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20295"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "UWSTMT"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        } ]
+      }
+    } ]
+  } ]
+}

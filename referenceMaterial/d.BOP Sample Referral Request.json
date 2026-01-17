@@ -1,0 +1,240 @@
+{
+  "SignonRq" : {
+    "SignonPswd" : {
+      "CustId" : {
+        "CustLoginId" : "TESTG2"
+      }
+    },
+    "ClientApp" : {
+      "Org" : "API",
+      "Name" : "Full quote"
+    }
+  },
+  "InsuranceSvcRq" : [ {
+    "BOPPolicyQuoteInqRq" : [ {
+      "Producer" : [ {
+        "ProducerInfo" : {
+          "ContractNumber" : {
+            "value" : "000000"
+          },
+          "com.cna_branchCode" : [ {
+            "value" : "010"
+          } ]
+        }
+      } ],
+      "InsuredOrPrincipal" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "BOP Referral Sample Request"
+              }
+            },
+            "LegalEntityCd" : {
+              "value" : "CP"
+            },
+            "TaxIdentity" : [ {
+              "TaxIdTypeCd" : {
+                "value" : "FEIN"
+              },
+              "TaxId" : {
+                "value" : "921231231"
+              }
+            } ]
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "PhoneNumber" : {
+                "value" : "111-111-1111"
+              }
+            } ],
+            "EmailInfo" : [ {
+              "EmailAddr" : {
+                "value" : "test@cna.com"
+              }
+            } ]
+          }
+        },
+        "InsuredOrPrincipalInfo" : {
+          "BusinessInfo" : {
+            "SICCd" : {
+              "value" : "72310_50"
+            },
+            "NumEmployeesFullTime" : {
+              "value" : 11
+            },
+            "NumEmployeesPartTime" : {
+              "value" : 0
+            }
+          }
+        }
+      } ],
+      "CommlPolicy" : {
+        "ControllingStateProvCd" : {
+          "value" : "MS"
+        },
+        "ContractTerm" : {
+          "EffectiveDt" : {
+            "value" : "2026-01-13"
+          },
+          "ExpirationDt" : {
+            "value" : "2027-01-13"
+          }
+        },
+        "CommlPolicySupplement" : {
+          "LengthTimeInBusiness" : {
+            "NumUnits" : {
+              "value" : 23
+            }
+          }
+        }
+      },
+      "Location" : [ {
+        "Addr" : {
+          "AddrTypeCd" : [ {
+            "value" : "MailingAddress"
+          } ],
+          "Addr1" : {
+            "value" : "123 Main St"
+          },
+          "City" : {
+            "value" : "Hattiesburg"
+          },
+          "StateProvCd" : {
+            "value" : "MS"
+          },
+          "PostalCode" : {
+            "value" : "39402"
+          }
+        },
+        "id" : "L1"
+      } ],
+      "BOPLineBusiness" : {
+        "PropertyInfo" : {
+          "CommlPropertyInfo" : [ {
+            "ItemValueAmt" : {
+              "Amt" : {
+                "value" : 400000
+              }
+            },
+            "CommlCoverage" : [ {
+              "CoverageCd" : {
+                "value" : "BLDG"
+              },
+              "Limit" : [ {
+                "FormatInteger" : {
+                  "value" : 0
+                }
+              } ]
+            }, {
+              "CoverageCd" : {
+                "value" : "BLDG"
+              },
+              "Deductible" : [ {
+                "FormatInteger" : {
+                  "value" : 1000
+                }
+              } ]
+            }, {
+              "CoverageCd" : {
+                "value" : "BPP"
+              },
+              "Limit" : [ {
+                "FormatInteger" : {
+                  "value" : 66000
+                }
+              } ]
+            } ],
+            "LocationRef" : "L1"
+          } ]
+        },
+        "LiabilityInfo" : {
+          "CommlCoverage" : [ {
+            "CoverageCd" : {
+              "value" : "EAOCC"
+            },
+            "Limit" : [ {
+              "FormatInteger" : {
+                "value" : 1000000
+              },
+              "LimitAppliesToCd" : [ {
+                "value" : "PerOcc"
+              } ]
+            } ]
+          }, {
+            "CoverageCd" : {
+              "value" : "GENAG"
+            },
+            "Limit" : [ {
+              "FormatInteger" : {
+                "value" : 2000000
+              },
+              "LimitAppliesToCd" : [ {
+                "value" : "Aggregate"
+              } ]
+            } ]
+          } ],
+          "GeneralLiabilityClassification" : [ {
+            "Exposure" : {
+              "value" : 400000
+            },
+            "LocationRef" : "L1"
+          } ]
+        },
+        "com.cna_QuestionAnswer" : [ {
+          "com.cna_QuestionCd" : {
+            "value" : "UWSTMT"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        } ]
+      },
+      "CommlSubLocation" : [ {
+        "Construction" : {
+          "ConstructionCd" : [ {
+            "value" : "MNC"
+          } ],
+          "YearBuilt" : {
+            "value" : "2007"
+          },
+          "BldgArea" : {
+            "NumUnits" : {
+              "value" : 1200
+            }
+          },
+          "NumStories" : {
+            "value" : 1
+          }
+        },
+        "BldgProtection" : {
+          "SprinkleredPct" : {
+            "value" : 100
+          }
+        },
+        "BldgOccupancy" : [ {
+          "AreaOccupied" : {
+            "NumUnits" : {
+              "value" : 1200
+            }
+          },
+          "com.cna_OccupancyTypeCd" : {
+            "value" : "a"
+          },
+          "com.cna_AreaLeased" : [ {
+            "NumUnits" : {
+              "value" : 63100
+            }
+          } ],
+          "com.cna_LeasedSpaceDesc" : [ {
+            "value" : "NA"
+          } ]
+        } ],
+        "LocationRef" : "L1"
+      } ]
+    } ]
+  } ]
+}

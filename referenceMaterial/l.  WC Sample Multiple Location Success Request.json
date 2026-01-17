@@ -1,0 +1,276 @@
+{
+  "SignonRq" : {
+    "SignonPswd" : {
+      "CustId" : {
+        "CustLoginId" : "TESTG2"
+      }
+    },
+    "ClientApp" : {
+      "Org" : "API",
+      "Name" : "Full quote"
+    }
+  },
+  "InsuranceSvcRq" : [ {
+    "WorkCompPolicyQuoteInqRq" : [ {
+      "Producer" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "Business Insurance"
+              }
+            }
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "PhoneNumber" : {
+                "value" : "1111111111"
+              }
+            } ]
+          }
+        },
+        "ProducerInfo" : {
+          "ContractNumber" : {
+            "value" : "000000"
+          },
+          "com.cna_branchCode" : [ {
+            "value" : "010"
+          } ]
+        }
+      } ],
+      "InsuredOrPrincipal" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "WC Multiple Location Sample Request"
+              }
+            },
+            "LegalEntityCd" : {
+              "value" : "LL"
+            },
+            "TaxIdentity" : [ {
+              "TaxIdTypeCd" : {
+                "value" : "FEIN"
+              },
+              "TaxId" : {
+                "value" : "921231231"
+              }
+            } ],
+            "id" : "N001"
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "PhoneNumber" : {
+                "value" : "+1-111-1111111"
+              }
+            } ],
+            "EmailInfo" : [ {
+              "EmailAddr" : {
+                "value" : "test@cna.com"
+              }
+            } ]
+          }
+        },
+        "InsuredOrPrincipalInfo" : {
+          "BusinessInfo" : {
+            "SICCd" : {
+              "value" : "54514_50"
+            }
+          }
+        }
+      } ],
+      "CommlPolicy" : {
+        "ControllingStateProvCd" : {
+          "value" : "MI"
+        },
+        "ContractTerm" : {
+          "EffectiveDt" : {
+            "value" : "2026-01-13"
+          },
+          "ExpirationDt" : {
+            "value" : "2027-01-13"
+          }
+        },
+        "id" : "PolicyLevel",
+        "CommlPolicySupplement" : {
+          "LengthTimeInBusiness" : {
+            "NumUnits" : {
+              "value" : 20
+            }
+          }
+        }
+      },
+      "Location" : [ {
+        "ItemIdInfo" : {
+          "AgencyId" : {
+            "value" : "1"
+          }
+        },
+        "Addr" : {
+          "Addr1" : {
+            "value" : "123 Main St"
+          },
+          "City" : {
+            "value" : "West Bloomfield"
+          },
+          "StateProvCd" : {
+            "value" : "MI"
+          },
+          "PostalCode" : {
+            "value" : "48322"
+          }
+        },
+        "id" : "L1"
+      }, {
+        "ItemIdInfo" : {
+          "AgencyId" : {
+            "value" : "2"
+          }
+        },
+        "Addr" : {
+          "Addr1" : {
+            "value" : "151 n franklin st"
+          },
+          "Addr2" : { },
+          "City" : {
+            "value" : "Chicago"
+          },
+          "StateProvCd" : {
+            "value" : "IL"
+          },
+          "PostalCode" : {
+            "value" : "60606"
+          }
+        },
+        "id" : "L2"
+      } ],
+      "WorkCompLineBusiness" : {
+        "WorkCompRateState" : [ {
+          "StateProvCd" : {
+            "value" : "MI"
+          },
+          "CommlCoverage" : [ {
+            "CoverageCd" : {
+              "value" : "MERIT"
+            },
+            "com.cna_BureauID" : {
+              "value" : "9999999A"
+            },
+            "CommlCoverageSupplement" : [ {
+              "RatingFactor" : {
+                "value" : -0.05
+              }
+            } ]
+          } ],
+          "WorkCompLocInfo" : [ {
+            "NumEmployees" : {
+              "value" : 24
+            },
+            "WorkCompRateClass" : [ {
+              "RatingClassificationCd" : {
+                "value" : "8810A"
+              },
+              "Exposure" : "232000"
+            } ],
+            "LocationRef" : "L1",
+            "NameInfoRef" : "N001"
+          } ]
+        }, {
+          "StateProvCd" : {
+            "value" : "IL"
+          },
+          "WorkCompLocInfo" : [ {
+            "NumEmployees" : {
+              "value" : 12
+            },
+            "WorkCompRateClass" : [ {
+              "RatingClassificationCd" : {
+                "value" : "9101A"
+              },
+              "Exposure" : "30019"
+            } ],
+            "LocationRef" : "L2",
+            "NameInfoRef" : "N001"
+          } ]
+        } ],
+        "CommlCoverage" : [ {
+          "CoverageCd" : {
+            "value" : "WCEL"
+          },
+          "Limit" : [ {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "BIEachOcc"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisPol"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 1000000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisEachEmpl"
+            } ]
+          } ]
+        } ],
+        "com.cna_QuestionAnswer" : [ {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK20298"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK20299"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK20300"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK20301"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK20302"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "UWSTMT"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        } ]
+      }
+    } ]
+  } ]
+}

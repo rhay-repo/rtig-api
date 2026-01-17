@@ -1,0 +1,255 @@
+{
+  "SignonRq" : {
+    "SignonPswd" : {
+      "CustId" : {
+        "CustLoginId" : "QATEST"
+      }
+    },
+    "ClientApp" : {
+      "Org" : "CNA",
+      "Name" : "Sample",
+      "Version" : "1"
+    }
+  },
+  "InsuranceSvcRq" : [ {
+    "WorkCompPolicyQuoteInqRq" : [ {
+      "Producer" : [ {
+        "ProducerInfo" : {
+          "ContractNumber" : {
+            "value" : "018297"
+          },
+          "com.cna_branchCode" : [ {
+            "value" : "010"
+          } ]
+        }
+      } ],
+      "InsuredOrPrincipal" : [ {
+        "GeneralPartyInfo" : {
+          "NameInfo" : [ {
+            "CommlName" : {
+              "CommercialName" : {
+                "value" : "WC Invalid Data Error Sample Request"
+              }
+            },
+            "LegalEntityCd" : {
+              "value" : "ZX"
+            },
+            "TaxIdentity" : [ {
+              "TaxIdTypeCd" : {
+                "value" : "FEIN"
+              },
+              "TaxId" : {
+                "value" : "921231231"
+              }
+            } ],
+            "id" : "N001"
+          } ],
+          "Addr" : [ {
+            "AddrTypeCd" : [ {
+              "value" : "MailingAddress"
+            } ],
+            "Addr1" : {
+              "value" : "123 Main St"
+            },
+            "City" : {
+              "value" : "Chicago"
+            },
+            "StateProvCd" : {
+              "value" : "IL"
+            },
+            "PostalCode" : {
+              "value" : "60606"
+            }
+          } ],
+          "Communications" : {
+            "PhoneInfo" : [ {
+              "PhoneTypeCd" : {
+                "value" : "Phone"
+              },
+              "PhoneNumber" : {
+                "value" : "+1-111-1111111"
+              }
+            } ],
+            "EmailInfo" : [ {
+              "EmailAddr" : {
+                "value" : "user@example.com"
+              }
+            } ]
+          }
+        },
+        "InsuredOrPrincipalInfo" : {
+          "BusinessInfo" : {
+            "SICCd" : {
+              "value" : "48120_50"
+            },
+            "NumEmployeesFullTime" : {
+              "value" : 5
+            },
+            "NumEmployeesPartTime" : {
+              "value" : 0
+            }
+          }
+        }
+      } ],
+      "CommlPolicy" : {
+        "ControllingStateProvCd" : {
+          "value" : "IL"
+        },
+        "ContractTerm" : {
+          "EffectiveDt" : {
+            "value" : "2026-01-13"
+          },
+          "ExpirationDt" : {
+            "value" : "2027-01-13"
+          }
+        },
+        "NumLosses" : {
+          "value" : 0
+        },
+        "OtherOrPriorPolicy" : [ {
+          "PolicyCd" : {
+            "value" : "Prior"
+          },
+          "PolicyNumber" : {
+            "value" : "TBD"
+          }
+        } ],
+        "CommlPolicySupplement" : {
+          "LengthTimeInBusiness" : {
+            "NumUnits" : {
+              "value" : 2
+            }
+          },
+          "com.cna_NumPowerUnitsOwned" : {
+            "NumUnits" : {
+              "value" : 0
+            }
+          }
+        }
+      },
+      "Location" : [ {
+        "ItemIdInfo" : {
+          "AgencyId" : {
+            "value" : "L1"
+          }
+        },
+        "Addr" : {
+          "AddrTypeCd" : [ {
+            "value" : "MailingAddress"
+          } ],
+          "Addr1" : {
+            "value" : "151 N Franklin"
+          },
+          "City" : {
+            "value" : "Chicago"
+          },
+          "StateProvCd" : {
+            "value" : "IL"
+          },
+          "PostalCode" : {
+            "value" : "60606"
+          }
+        },
+        "id" : "L1"
+      } ],
+      "WorkCompLineBusiness" : {
+        "LOBCd" : {
+          "value" : "WC"
+        },
+        "WorkCompRateState" : [ {
+          "StateProvCd" : {
+            "value" : "IL"
+          },
+          "WorkCompLocInfo" : [ {
+            "NumEmployees" : {
+              "value" : 5
+            },
+            "WorkCompRateClass" : [ {
+              "NumEmployees" : {
+                "value" : 5
+              },
+              "RatingClassificationCd" : {
+                "value" : "8017A"
+              },
+              "Exposure" : "167600"
+            } ],
+            "com.cna_QuestionAnswer" : [ null ],
+            "LocationRef" : "L1",
+            "NameInfoRef" : "N001"
+          } ]
+        } ],
+        "CommlCoverage" : [ {
+          "CoverageCd" : {
+            "value" : "WCEL"
+          },
+          "Limit" : [ {
+            "FormatInteger" : {
+              "value" : 100000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "BIEachOcc"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 500000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisPol"
+            } ]
+          }, {
+            "FormatInteger" : {
+              "value" : 100000
+            },
+            "LimitAppliesToCd" : [ {
+              "value" : "DisEachEmpl"
+            } ]
+          } ]
+        } ],
+        "QuestionAnswer" : [ {
+          "QuestionCd" : {
+            "value" : "WORK06"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        } ],
+        "com.cna_QuestionAnswer" : [ {
+          "com.cna_QuestionCd" : {
+            "value" : "WORK06"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20292"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20294"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "com.cna_WORK20295"
+          },
+          "YesNoCd" : {
+            "value" : "NO"
+          }
+        }, {
+          "com.cna_QuestionCd" : {
+            "value" : "UWSTMT"
+          },
+          "YesNoCd" : {
+            "value" : "YES"
+          }
+        } ]
+      }
+    } ]
+  } ]
+}
